@@ -1,0 +1,1 @@
+This Is the story of SideFlip's Story and his birth March 18,1996 The little dingus, John Karlen. He was a little dude that pooped his pants a lot  When he turned 12 I played one of the most Mehh games,Super smash.bros brawl. I was 12 so the ESRB was like "You can play this game but your little bro can't and you have all sisters so it is not called smash bros."
